@@ -1,0 +1,48 @@
+body{
+    background-image:url(ramadan-kareem-background-with-mosque-silhouette-for-islamic-greeting-card-and-poster-vector.jpg) ;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+    display: flex;
+    
+    
+}
+.main {
+    display: block;
+ margin-left: 200px;
+ margin-top: 190px;
+ text-align: center;
+ font-weight: bolder !important;
+ color:rgb(0, 0, 0);
+ }
+.timer {
+ font-size: 60px !important;
+ text-align: center;
+
+ font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ color: rgb(233, 233, 196);
+
+ 
+}
+
+  @keyframes glow {
+    0% { text-shadow: 0 0 5px #ff0000; }
+    50% { text-shadow: 0 0 20px #ff0000; }
+    100% { text-shadow: 0 0 5px #ff0000; }
+  }
+  
+  .timer {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    animation: glow 1.5s infinite alternate;
+  }
+
+  @media screen and (min-width:300px) and (max-width:600px){
+    h3 {
+      font-size: 1.8rem;
+  }
+  p {
+      font-size: 1rem;
+  }
+  }
+  
